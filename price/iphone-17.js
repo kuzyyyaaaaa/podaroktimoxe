@@ -2,20 +2,20 @@
 // Стрелка вниз ставится сама, если price < prev.
 window.PRICE = {
   title: 'iPhone 17, 17E и Air',
-  date: '17.11.2026',
+  date: '26.11.2026',
   size: 'large',
   models: [
     { name: 'iPhone 17e', phone: 'iphone-17e', rows: [
       { mem: '256 ГБ', price: 64400, prev: 64400 },
-      { mem: '512 ГБ', price: 72100, prev: 68200 },
+      { mem: '512 ГБ', price: 75400, prev: 72100 },
     ]},
     { name: 'iPhone 17', phone: 'iphone-17', rows: [
-      { mem: '256 ГБ', price: 79400, prev: 79200 },
-      { mem: '512 ГБ', price: 97400, prev: 93000 },
+      { mem: '256 ГБ', price: 79200, prev: 79400 },
+      { mem: '512 ГБ', price: 99600, prev: 97400 },
     ]},
     { name: 'iPhone Air', phone: 'iphone-air', rows: [
       { mem: '256 ГБ', price: 82000, prev: 82000 },
-      { mem: '512 ГБ', price: 88800, prev: 86900 },
+      { mem: '512 ГБ', price: 87500, prev: 88800 },
       { mem: '1 ТБ', price: 97900, prev: 97900 },
     ]},
   ],

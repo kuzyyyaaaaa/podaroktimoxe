@@ -2,20 +2,20 @@
 // Стрелка вниз ставится сама, если price < prev.
 window.PRICE = {
   title: 'iPhone 18 Pro\nи Pro Max',
-  date: '26.11.2026',
+  date: '04.12.2026',
   size: 'large',
   models: [
     { name: 'iPhone 18 Pro', phone: 'iphone-18-pro', rows: [
-      { mem: '256 ГБ', price: 120500, prev: 116100 },
-      { mem: '512 ГБ', price: 142500, prev: 140800 },
-      { mem: '1 ТБ', price: 172200, prev: 171600 },
-      { mem: '2 ТБ', price: 238700, prev: 226100 },
+      { mem: '256 ГБ', price: 122700, prev: 120500 },
+      { mem: '512 ГБ', price: 146900, prev: 142500 },
+      { mem: '1 ТБ', price: 184300, prev: 172200 },
+      { mem: '2 ТБ', price: 238700, prev: 238700 },
     ]},
     { name: 'iPhone 18 Pro Max', phone: 'iphone-18-pro-max', rows: [
-      { mem: '256 ГБ', price: 128700, prev: 130700 },
-      { mem: '512 ГБ', price: 152900, prev: 151300 },
-      { mem: '1 ТБ', price: 193100, prev: 192500 },
-      { mem: '2 ТБ', price: 244200, prev: 256300 },
+      { mem: '256 ГБ', price: 129300, prev: 128700 },
+      { mem: '512 ГБ', price: 151800, prev: 152900 },
+      { mem: '1 ТБ', price: 198600, prev: 193100 },
+      { mem: '2 ТБ', price: 257400, prev: 244200 },
     ]},
   ],
 };

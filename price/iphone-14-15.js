@@ -2,25 +2,19 @@
 // Стрелка вниз ставится сама, если price < prev.
 window.PRICE = {
   title: 'iPhone 14 и 15',
-  date: '26.11.2026',
+  date: '04.12.2026',
+  size: 'large',
   models: [
-    { name: 'iPhone 14', phone: 'iphone-14', rows: [
-      { mem: '512 ГБ', price: 64400, prev: 64400 },
-    ]},
     { name: 'iPhone 14 Plus', phone: 'iphone-14-plus', rows: [
-      { mem: '256 ГБ', price: 63800, prev: 63800 },
-      { mem: '512 ГБ', price: 69900, prev: 69900 },
+      { mem: '512 ГБ', price: 74300, prev: 69900 },
     ]},
     { name: 'iPhone 15', phone: 'iphone-15', rows: [
-      { mem: '128 ГБ', price: 54500, prev: 54500 },
+      { mem: '128 ГБ', price: 60000, prev: 54500 },
       { mem: '256 ГБ', price: 68800, prev: 68800 },
       { mem: '512 ГБ', price: 79100, prev: 79100 },
     ]},
     { name: 'iPhone 15 Plus', phone: 'iphone-15-plus', rows: [
-      { mem: '128 ГБ', price: 66600, prev: 66600 },
-    ]},
-    { name: 'iPhone 15 Pro Max', phone: 'iphone-15-pro-max', rows: [
-      { mem: '256 ГБ', price: 94100, prev: 94100 },
+      { mem: '128 ГБ', price: 68800, prev: 66600 },
     ]},
   ],
 };

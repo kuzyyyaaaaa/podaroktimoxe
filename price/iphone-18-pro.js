@@ -2,7 +2,7 @@
 // Стрелка вниз ставится сама, если price < prev.
 window.PRICE = {
   title: 'iPhone 18 Pro\nи Pro Max',
-  date: '04.12.2026',
+  date: '05.12.2026',
   size: 'large',
   models: [
     { name: 'iPhone 18 Pro', phone: 'iphone-18-pro', rows: [

@@ -2,7 +2,7 @@
 // Стрелка вниз ставится сама, если price < prev.
 window.PRICE = {
   title: 'iPhone Duo',
-  date: '04.12.2026',
+  date: '05.12.2026',
   size: 'large',
   hero: 'iphone-duo-hero',
   models: [
